@@ -1,20 +1,13 @@
-DEFAULT_CONFIGURATION
-    FILE_USER
-        root
-    FILE_GROUP
-        root
-    FILE_MODE
-        0644
-    DIRECTORY_USER
-        root
-    DIRECTORY_GROUP
-        root
-    DIRECTORY_MODE
-        0755
-    CAPABILITIES
-    ACL
-    SELINUX
-        LABEL
-            policy
+DEFAULTCONFIGURATION
+    fileUser:       root
+    fileGroup:      root
+    fileMode:       0644
+    directoryUser:  root
+    directoryGroup: root
+    directoryMode:  0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
 
 DESCRIPTORS
