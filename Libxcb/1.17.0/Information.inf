@@ -17,11 +17,10 @@ KERNELDEPENDENCIES
 OPTIONS
     name: LibXdmcp
     description: Enable libXdmcp support
-    active: false
     dependencies:
         @XorgBase-Main:LibXdmcp>=1.1.4
     kernelDependencies:
 
 UNIQUEDEPENDENCIES
-UNIQUEOPTIONS
+OPTIONGROUPS
 ALLOWCODEPENDENCIES

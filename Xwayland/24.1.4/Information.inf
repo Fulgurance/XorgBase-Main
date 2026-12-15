@@ -20,46 +20,40 @@ KERNELDEPENDENCIES
 OPTIONS
     name: Libepoxy
     description: Enable libepoxy support needed for glamor
-    active: false
     dependencies:
         @GraphicsLibraries-Main:Libepoxy>=1.5.10
     kernelDependencies:
 
     name: Libtirpc
     description: Enable libtirpc support
-    active: false
     dependencies:
         @NetworkingLibraries-Main:Libtirpc>=1.3.3
     kernelDependencies:
 
     name: Mesa
     description: Enable mesa support
-    active: false
     dependencies:
         @GraphicsLibraries-Main:Mesa>=23.1.6
     kernelDependencies:
 
     name: Libgcrypt
     description: Enable libgcrypt support
-    active: false
     dependencies:
         @SecurityLibraries-Main:Libgcrypt>=1.10.2
     kernelDependencies:
 
     name: Nettle
     description: Enable nettle support
-    active: false
     dependencies:
         @SecurityLibraries-Main:Nettle>=3.9.1
     kernelDependencies:
 
     name: Xmlto
     description: Enable xmlto support
-    active: false
     dependencies:
         @Xml-Main:Xmlto>=0.0.28
     kernelDependencies:
 
 UNIQUEDEPENDENCIES
-UNIQUEOPTIONS
+OPTIONGROUPS
 ALLOWCODEPENDENCIES

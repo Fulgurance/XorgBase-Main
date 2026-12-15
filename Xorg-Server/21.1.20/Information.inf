@@ -26,21 +26,18 @@ OPTIONS
 
     name: Libepoxy
     description: Enable libepoxy support needed for glamor
-    active: false
     dependencies:
         @GraphicsLibraries-Main:Libepoxy>=1.5.10
     kernelDependencies:
 
     name: Libtirpc
     description: Enable libtirpc support
-    active: false
     dependencies:
         @NetworkingLibraries-Main:Libtirpc>=1.3.3
     kernelDependencies:
 
     name: LibXdmcp
     description: Enable libXdmcp support
-    active: false
     dependencies:
         @XorgBase-Main:LibXdmcp>=1.1.4
     kernelDependencies:
@@ -54,7 +51,6 @@ OPTIONS
 
     name: Xf86-Input-Libinput
     description: Enable xf86-input-libinput support
-    active: false
     dependencies:
         @InputDrivers-Main:Xf86-Input-Libinput>=1.3.0
     kernelDependencies:
@@ -68,54 +64,47 @@ OPTIONS
 
     name: Libunwind
     description: Enable libunwind support
-    active: false
     dependencies:
         @GraphicsLibraries-Main:Libunwind>=1.6.2
     kernelDependencies:
 
     name: Nettle
     description: Enable nettle support
-    active: false
     dependencies:
         @SecurityLibraries-Main:Nettle>=3.9.1
     kernelDependencies:
 
     name: Libgcrypt
     description: Enable libgcrypt support
-    active: false
     dependencies:
         @SecurityLibraries-Main:Libgcrypt>=1.10.2
     kernelDependencies:
 
     name: Xcb-Util-Keysyms
     description: Enable xcb-util-keysyms support
-    active: false
     dependencies:
         @XorgBase-Main:Xcb-Util-Keysyms>=0.4.1
     kernelDependencies:
 
     name: Xcb-Util-Image
     description: Enable xcb-util-image support
-    active: false
     dependencies:
         @XorgBase-Main:Xcb-Util-Image>=0.4.1
     kernelDependencies:
 
     name: Xcb-Util-Renderutil
     description: Enable xcb-util-renderutil support
-    active: false
     dependencies:
         @XorgBase-Main:Xcb-Util-Renderutil>=0.3.10
     kernelDependencies:
 
     name: Xcb-Util-Wm
     description: Enable xcb-util-Wm support
-    active: false
     dependencies:
         @XorgBase-Main:Xcb-Util-Wm>=0.4.2
     kernelDependencies:
 
 UNIQUEDEPENDENCIES
-UNIQUEOPTIONS
+OPTIONGROUPS
 ALLOWCODEPENDENCIES
     @InputDrivers-Main:Xf86-Input-Libinput

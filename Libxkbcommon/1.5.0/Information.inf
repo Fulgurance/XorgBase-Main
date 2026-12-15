@@ -16,19 +16,17 @@ KERNELDEPENDENCIES
 OPTIONS
     name: Libxcb
     description: Enable libxcb support
-    active: false
     dependencies:
         @XorgBase-Main:Libxcb>=1.16.0
     kernelDependencies:
 
     name: Wayland
     description: Enable wayland support
-    active: false
     dependencies:
         @GraphicsLibraries-Main:Wayland>=1.22.0
         @GraphicsLibraries-Main:Wayland-Protocols>=1.32.0
     kernelDependencies:
 
 UNIQUEDEPENDENCIES
-UNIQUEOPTIONS
+OPTIONGROUPS
 ALLOWCODEPENDENCIES

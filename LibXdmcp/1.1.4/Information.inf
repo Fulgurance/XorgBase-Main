@@ -16,25 +16,22 @@ KERNELDEPENDENCIES
 OPTIONS
     name: Xmlto
     description: Enable xmlto support
-    active: false
     dependencies:
         @Xml-Main:Xmlto>=0.0.28
     kernelDependencies:
 
     name: Fop
     description: Enable fop support
-    active: false
     dependencies:
         @GraphicsLibraries-Main:Fop>=2.9.0
     kernelDependencies:
 
     name: Libxslt
     description: Enable libxslt support
-    active: false
     dependencies:
         @BaseLibraries-Main:Libxslt>=1.1.38
     kernelDependencies:
 
 UNIQUEDEPENDENCIES
-UNIQUEOPTIONS
+OPTIONGROUPS
 ALLOWCODEPENDENCIES
