@@ -7,8 +7,7 @@ class Target < ISM::Software
                                         --sysconfdir=/etc       \
                                         --localstatedir=/var    \
                                         --disable-static",
-                        path:           buildDirectoryPath,
-                        environment: {"PYTHON" => "python3"})
+                        path:           buildDirectoryPath)
     end
 
     def prepareInstallation
