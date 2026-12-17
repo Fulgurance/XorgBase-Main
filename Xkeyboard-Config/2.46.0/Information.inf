@@ -12,6 +12,7 @@ WEBSITE
     https://gitlab.freedesktop.org/xkeyboard-config/xkeyboard-config
 DEPENDENCIES
         @ProgrammingTools-Main:Ninja>=1.12.1
+        @ProgrammingTools-Main:Meson>=1.6.0
 KERNELDEPENDENCIES
 OPTIONS
 UNIQUEDEPENDENCIES
