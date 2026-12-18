@@ -90,3 +90,113 @@ DESCRIPTORS
     acl:
     selinux:
         label: policy
+
+    target:       /usr/libexec/xkbcommon/xkbcli-compile-compose
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
+
+    target:       /usr/libexec/xkbcommon/xkbcli-compile-keymap
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
+
+    target:       /usr/libexec/xkbcommon/xkbcli-dump-keymap
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
+
+    target:       /usr/libexec/xkbcommon/xkbcli-dump-keymap-wayland
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
+
+    target:       /usr/libexec/xkbcommon/xkbcli-dump-keymap-x11
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
+
+    target:       /usr/libexec/xkbcommon/xkbcli-how-to-type
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
+
+    target:       /usr/libexec/xkbcommon/xkbcli-interactive
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
+
+    target:       /usr/libexec/xkbcommon/xkbcli-interactive-evdev
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
+
+    target:       /usr/libexec/xkbcommon/xkbcli-interactive-wayland
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
+
+    target:       /usr/libexec/xkbcommon/xkbcli-interactive-x11
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
+
+    target:       /usr/libexec/xkbcommon/xkbcli-list
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy

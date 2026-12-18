@@ -90,3 +90,43 @@ DESCRIPTORS
     acl:
     selinux:
         label: policy
+
+    target:       /usr/share/X11/x11perfcomp/Xmark
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
+
+    target:       /usr/share/X11/x11perfcomp/fillblnk
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
+
+    target:       /usr/share/X11/x11perfcomp/perfboth
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
+
+    target:       /usr/share/X11/x11perfcomp/perfratio
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
