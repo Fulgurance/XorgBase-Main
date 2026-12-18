@@ -32,23 +32,23 @@ class Target < ISM::Software
 
         runNinjaCommand(arguments:      "install",
                         path:           buildDirectoryPath,
-                        environment:    {"DESTDIR" => "#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}"})
+                        environment:    {"DESTDIR" => "#{builtSoftwareDirectoryPath}#{rootPath}"})
 
-        makeDirectory("#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}etc/X11/xorg.conf.d")
-        makeDirectory("#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}etc/sysconfig")
+        makeDirectory("#{builtSoftwareDirectoryPath}#{rootPath}etc/X11/xorg.conf.d")
+        makeDirectory("#{builtSoftwareDirectoryPath}#{rootPath}etc/sysconfig")
 
-        if File.exists?("#{Ism.settings.rootPath}etc/sysconfig/createfiles")
+        if File.exists?("#{rootPath}etc/sysconfig/createfiles")
             copyFile(   "/etc/sysconfig/createfiles",
-                        "#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}etc/sysconfig/createfiles")
+                        "#{builtSoftwareDirectoryPath}#{rootPath}etc/sysconfig/createfiles")
         else
-            generateEmptyFile("#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}etc/sysconfig/createfiles")
+            generateEmptyFile("#{builtSoftwareDirectoryPath}#{rootPath}etc/sysconfig/createfiles")
         end
 
         createFilesData = <<-CODE
         /tmp/.ICE-unix dir 1777 root root
         /tmp/.X11-unix dir 1777 root root
         CODE
-        fileUpdateContent("#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}etc/sysconfig/createfiles",createFilesData)
+        fileUpdateContent("#{builtSoftwareDirectoryPath}#{rootPath}etc/sysconfig/createfiles",createFilesData)
     end
 
 end
