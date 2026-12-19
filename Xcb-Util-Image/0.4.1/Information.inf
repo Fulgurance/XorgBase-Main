@@ -12,8 +12,3 @@ WEBSITE
     https://gitlab.freedesktop.org/xorg/lib/libxcb-image
 DEPENDENCIES
         @XorgBase-Main:Xcb-Util>=0.4.1
-KERNELDEPENDENCIES
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

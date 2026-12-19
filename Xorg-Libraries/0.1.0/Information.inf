@@ -44,8 +44,3 @@ DEPENDENCIES
         @XorgBase-Main:Libpciaccess>=0.17.0
         @XorgBase-Main:Libxkbfile>=1.1.2
         @XorgBase-Main:Libxshmfence>=1.3.2
-KERNELDEPENDENCIES
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

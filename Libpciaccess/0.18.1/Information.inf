@@ -12,8 +12,3 @@ WEBSITE
     https://gitlab.freedesktop.org/xorg/lib/libpciaccess
 DEPENDENCIES
         @ProgrammingTools-Main:Meson>=1.6.0
-KERNELDEPENDENCIES
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

@@ -12,8 +12,3 @@ WEBSITE
     https://gitlab.freedesktop.org/xorg/app/xclock
 DEPENDENCIES
         @XorgBase-Main:Xorg-Libraries>=0.0.0
-KERNELDEPENDENCIES
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

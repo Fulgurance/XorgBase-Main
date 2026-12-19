@@ -13,14 +13,8 @@ WEBSITE
 DEPENDENCIES
         @XorgBase-Main:LibXau>=1.0.11
         @XorgBase-Main:Xcb-Proto>=1.16.0
-KERNELDEPENDENCIES
 OPTIONS
     name: LibXdmcp
     description: Enable libXdmcp support
     dependencies:
         @XorgBase-Main:LibXdmcp>=1.1.4
-    kernelDependencies:
-
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

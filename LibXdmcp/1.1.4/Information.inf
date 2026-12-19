@@ -12,26 +12,18 @@ WEBSITE
     https://gitlab.freedesktop.org/xorg/lib/libxdmcp
 DEPENDENCIES
         @XorgBase-Main:Xorgproto>=0.0.0-20230201
-KERNELDEPENDENCIES
 OPTIONS
     name: Xmlto
     description: Enable xmlto support
     dependencies:
         @Xml-Main:Xmlto>=0.0.28
-    kernelDependencies:
 
     name: Fop
     description: Enable fop support
     dependencies:
         @GraphicsLibraries-Main:Fop>=2.9.0
-    kernelDependencies:
 
     name: Libxslt
     description: Enable libxslt support
     dependencies:
         @BaseLibraries-Main:Libxslt>=1.1.38
-    kernelDependencies:
-
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

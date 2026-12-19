@@ -12,8 +12,3 @@ WEBSITE
     https://gitlab.freedesktop.org/xorg/lib/libxcb-render-util
 DEPENDENCIES
         @XorgBase-Main:Libxcb>=1.16.0
-KERNELDEPENDENCIES
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

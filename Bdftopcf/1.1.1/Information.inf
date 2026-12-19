@@ -12,8 +12,3 @@ WEBSITE
     https://gitlab.freedesktop.org/xorg/util/bdftopcf/
 DEPENDENCIES
         @XorgBase-Main:Xcursor-Themes>=1.0.7
-KERNELDEPENDENCIES
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

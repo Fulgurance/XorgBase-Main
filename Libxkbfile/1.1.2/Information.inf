@@ -12,8 +12,3 @@ WEBSITE
     https://gitlab.freedesktop.org/xorg/lib/libxkbfile
 DEPENDENCIES
         @XorgBase-Main:LibX11>=1.8.6
-KERNELDEPENDENCIES
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

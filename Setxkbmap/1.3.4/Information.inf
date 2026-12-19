@@ -15,8 +15,3 @@ DEPENDENCIES
         @XorgBase-Main:Libxkbfile>=1.1.2
         @XorgBase-Main:LibX11>=1.8.6
         @XorgBase-Main:LibXrandr>=1.5.3
-KERNELDEPENDENCIES
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

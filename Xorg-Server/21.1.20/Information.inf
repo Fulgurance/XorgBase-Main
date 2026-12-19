@@ -15,96 +15,78 @@ DEPENDENCIES
         @XorgBase-Main:Xorg-Fonts>=0.0.0(Font-Util)
         @XorgBase-Main:Xkeyboard-Config>=2.39.0
         @XorgBase-Main:Libxcvt>=0.1.2
-KERNELDEPENDENCIES
 OPTIONS
     name: Elogind
     description: Enable elogind support
     active: true
     dependencies:
         @Utilities-Main:Elogind>=252.9.0(Linux-Pam,Polkit)
-    kernelDependencies:
 
     name: Libepoxy
     description: Enable libepoxy support needed for glamor
     dependencies:
         @GraphicsLibraries-Main:Libepoxy>=1.5.10
-    kernelDependencies:
 
     name: Libtirpc
     description: Enable libtirpc support
     dependencies:
         @NetworkingLibraries-Main:Libtirpc>=1.3.3
-    kernelDependencies:
 
     name: LibXdmcp
     description: Enable libXdmcp support
     dependencies:
         @XorgBase-Main:LibXdmcp>=1.1.4
-    kernelDependencies:
 
     name: Xwayland
     description: Enable xwayland support
     active: true
     dependencies:
         @XorgBase-Main:Xwayland>=23.2.0
-    kernelDependencies:
 
     name: Xf86-Input-Libinput
     description: Enable xf86-input-libinput support
     dependencies:
         @InputDrivers-Main:Xf86-Input-Libinput>=1.3.0
-    kernelDependencies:
 
     name: Acpid
     description: Enable acpid support
     active: true
     dependencies:
         @Utilities-Main:Acpid>=2.0.34
-    kernelDependencies:
 
     name: Libunwind
     description: Enable libunwind support
     dependencies:
         @GraphicsLibraries-Main:Libunwind>=1.6.2
-    kernelDependencies:
 
     name: Nettle
     description: Enable nettle support
     dependencies:
         @SecurityLibraries-Main:Nettle>=3.9.1
-    kernelDependencies:
 
     name: Libgcrypt
     description: Enable libgcrypt support
     dependencies:
         @SecurityLibraries-Main:Libgcrypt>=1.10.2
-    kernelDependencies:
 
     name: Xcb-Util-Keysyms
     description: Enable xcb-util-keysyms support
     dependencies:
         @XorgBase-Main:Xcb-Util-Keysyms>=0.4.1
-    kernelDependencies:
 
     name: Xcb-Util-Image
     description: Enable xcb-util-image support
     dependencies:
         @XorgBase-Main:Xcb-Util-Image>=0.4.1
-    kernelDependencies:
 
     name: Xcb-Util-Renderutil
     description: Enable xcb-util-renderutil support
     dependencies:
         @XorgBase-Main:Xcb-Util-Renderutil>=0.3.10
-    kernelDependencies:
 
     name: Xcb-Util-Wm
     description: Enable xcb-util-Wm support
     dependencies:
         @XorgBase-Main:Xcb-Util-Wm>=0.4.2
-    kernelDependencies:
-
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
 ALLOWCODEPENDENCIES
     @InputDrivers-Main:Xf86-Input-Libinput

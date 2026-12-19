@@ -51,8 +51,3 @@ DEPENDENCIES
         @XorgBase-Main:Xwd>=1.0.9
         @XorgBase-Main:Xwininfo>=1.1.6
         @XorgBase-Main:Xwud>=1.0.6
-KERNELDEPENDENCIES
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES
