@@ -11,5 +11,5 @@ DESCRIPTION
 WEBSITE
     https://gitlab.freedesktop.org/xorg/app/xmessage
 DEPENDENCIES
-        @SystemBase-Main:SystemBase>=0.2.0
-        @XorgBase-Main:LibXaw>=1.0.15
+    @SystemBase-Main:SystemBase>=0.2.0
+    @XorgBase-Main:LibXaw>=1.0.15

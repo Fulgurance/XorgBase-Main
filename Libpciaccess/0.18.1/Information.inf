@@ -11,4 +11,4 @@ DESCRIPTION
 WEBSITE
     https://gitlab.freedesktop.org/xorg/lib/libpciaccess
 DEPENDENCIES
-        @ProgrammingTools-Main:Meson>=1.6.0
+    @ProgrammingTools-Main:Meson>=1.6.0

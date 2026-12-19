@@ -11,4 +11,4 @@ DESCRIPTION
 WEBSITE
     https://gitlab.freedesktop.org/xorg/proto/xorgproto
 DEPENDENCIES
-        @XorgBase-Main:Util-Macros>=1.20.0
+    @XorgBase-Main:Util-Macros>=1.20.0

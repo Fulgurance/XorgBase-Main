@@ -11,4 +11,4 @@ DESCRIPTION
 WEBSITE
     https://gitlab.freedesktop.org/xorg/app/xbacklight
 DEPENDENCIES
-        @XorgBase-Main:Xcb-Util>=0.4.0
+    @XorgBase-Main:Xcb-Util>=0.4.0

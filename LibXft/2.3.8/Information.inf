@@ -11,6 +11,6 @@ DESCRIPTION
 WEBSITE
     https://gitlab.freedesktop.org/xorg/lib/libxft
 DEPENDENCIES
-        @XorgBase-Main:LibXrender>=0.9.11
-        @XorgBase-Main:LibX11>=1.8.6
-        @GraphicsLibraries-Main:FreeType>=2.13.1
+    @XorgBase-Main:LibXrender>=0.9.11
+    @XorgBase-Main:LibX11>=1.8.6
+    @GraphicsLibraries-Main:FreeType>=2.13.1

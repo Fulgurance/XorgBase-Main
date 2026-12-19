@@ -11,7 +11,7 @@ DESCRIPTION
 WEBSITE
     https://github.com/xkbcommon/libxkbcommon
 DEPENDENCIES
-        @XorgBase-Main:Xkeyboard-Config>=2.39.0
+    @XorgBase-Main:Xkeyboard-Config>=2.39.0
 OPTIONS
     name: Libxcb
     description: Enable libxcb support

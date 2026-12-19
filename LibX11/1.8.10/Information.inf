@@ -11,5 +11,5 @@ DESCRIPTION
 WEBSITE
     https://gitlab.freedesktop.org/xorg/lib/libx11
 DEPENDENCIES
-        @XorgBase-Main:Xorgproto>=0.0.0-20230201
-        @XorgBase-Main:Libxcb>=1.16.0
+    @XorgBase-Main:Xorgproto>=0.0.0-20230201
+    @XorgBase-Main:Libxcb>=1.16.0

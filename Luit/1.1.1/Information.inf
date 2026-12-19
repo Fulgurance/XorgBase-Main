@@ -11,5 +11,5 @@ DESCRIPTION
 WEBSITE
     https://gitlab.freedesktop.org/xorg/app/luit
 DEPENDENCIES
-        @SystemBase-Main:SystemBase>=0.2.0
-        @XorgBase-Main:Libfontenc>=1.1.4
+    @SystemBase-Main:SystemBase>=0.2.0
+    @XorgBase-Main:Libfontenc>=1.1.4

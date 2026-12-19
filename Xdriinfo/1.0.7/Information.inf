@@ -11,4 +11,4 @@ DESCRIPTION
 WEBSITE
     https://gitlab.freedesktop.org/xorg/app/xdriinfo
 DEPENDENCIES
-        @GraphicsLibraries-Main:Mesa>=23.1.6
+    @GraphicsLibraries-Main:Mesa>=23.1.6

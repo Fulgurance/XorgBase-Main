@@ -11,6 +11,6 @@ DESCRIPTION
 WEBSITE
     https://gitlab.freedesktop.org/xorg/app/xcursorgen
 DEPENDENCIES
-        @SystemBase-Main:SystemBase>=0.2.0
-        @XorgBase-Main:LibX11>=1.8.6
-        @XorgBase-Main:LibXcursor>=1.2.1
+    @SystemBase-Main:SystemBase>=0.2.0
+    @XorgBase-Main:LibX11>=1.8.6
+    @XorgBase-Main:LibXcursor>=1.2.1

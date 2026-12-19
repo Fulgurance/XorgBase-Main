@@ -11,7 +11,7 @@ DESCRIPTION
 WEBSITE
     https://www.x.org
 DEPENDENCIES
-        @XorgBase-Main:Xcursor-Themes>=1.0.7
+    @XorgBase-Main:Xcursor-Themes>=1.0.7
 OPTIONS
     name: Font-Util
     description: Enable font-util support

@@ -11,6 +11,6 @@ DESCRIPTION
 WEBSITE
     https://gitlab.freedesktop.org/xorg/lib/libxvmc
 DEPENDENCIES
-        @XorgBase-Main:LibX11>=1.8.6
-        @XorgBase-Main:LibXext>=1.3.5
-        @XorgBase-Main:LibXv>=1.0.12
+    @XorgBase-Main:LibX11>=1.8.6
+    @XorgBase-Main:LibXext>=1.3.5
+    @XorgBase-Main:LibXv>=1.0.12

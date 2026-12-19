@@ -11,5 +11,5 @@ DESCRIPTION
 WEBSITE
     https://gitlab.freedesktop.org/xorg/app/sessreg
 DEPENDENCIES
-        @SystemBase-Main:SystemBase>=0.2.0
-        @XorgBase-Main:Xorgproto>=0.0.0-20230201
+    @SystemBase-Main:SystemBase>=0.2.0
+    @XorgBase-Main:Xorgproto>=0.0.0-20230201

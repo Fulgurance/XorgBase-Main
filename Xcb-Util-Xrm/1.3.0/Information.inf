@@ -11,4 +11,4 @@ DESCRIPTION
 WEBSITE
     https://github.com/Airblader/xcb-util-xrm
 DEPENDENCIES
-        @XorgBase-Main:Libxcb>=1.14.0
+    @XorgBase-Main:Libxcb>=1.14.0

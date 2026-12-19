@@ -11,5 +11,5 @@ DESCRIPTION
 WEBSITE
     https://gitlab.freedesktop.org/xorg/lib/libxscrnsaver
 DEPENDENCIES
-        @XorgBase-Main:LibX11>=1.8.6
-        @XorgBase-Main:LibXext>=1.3.5
+    @XorgBase-Main:LibX11>=1.8.6
+    @XorgBase-Main:LibXext>=1.3.5

@@ -11,5 +11,5 @@ DESCRIPTION
 WEBSITE
     https://codeberg.org/derat/xsettingsd
 DEPENDENCIES
-        @ProgrammingTools-Main:Cmake>=3.27.2
-        @XorgBase-Main:LibX11>=1.8.6
+    @ProgrammingTools-Main:Cmake>=3.27.2
+    @XorgBase-Main:LibX11>=1.8.6

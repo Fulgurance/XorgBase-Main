@@ -11,4 +11,4 @@ DESCRIPTION
 WEBSITE
     https://gitlab.freedesktop.org/xorg/util/bdftopcf/
 DEPENDENCIES
-        @XorgBase-Main:Xcursor-Themes>=1.0.7
+    @XorgBase-Main:Xcursor-Themes>=1.0.7

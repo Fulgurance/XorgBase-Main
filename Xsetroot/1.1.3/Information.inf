@@ -11,7 +11,7 @@ DESCRIPTION
 WEBSITE
     https://gitlab.freedesktop.org/xorg/app/xsetroot
 DEPENDENCIES
-        @XorgBase-Main:Xbitmaps>=1.1.3
-        @XorgBase-Main:LibXmu>=1.1.4
-        @XorgBase-Main:LibX11>=1.8.6
-        @XorgBase-Main:LibXcursor>=1.2.1
+    @XorgBase-Main:Xbitmaps>=1.1.3
+    @XorgBase-Main:LibXmu>=1.1.4
+    @XorgBase-Main:LibX11>=1.8.6
+    @XorgBase-Main:LibXcursor>=1.2.1

@@ -11,6 +11,6 @@ DESCRIPTION
 WEBSITE
     https://gitlab.freedesktop.org/xorg/lib/libxfont
 DEPENDENCIES
-        @XorgBase-Main:Xorgproto>=0.0.0-20230201
-        @XorgBase-Main:Libfontenc>=1.1.7
-        @GraphicsLibraries-Main:FreeType>=2.13.1
+    @XorgBase-Main:Xorgproto>=0.0.0-20230201
+    @XorgBase-Main:Libfontenc>=1.1.7
+    @GraphicsLibraries-Main:FreeType>=2.13.1
