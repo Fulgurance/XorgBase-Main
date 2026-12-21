@@ -1,5 +1,3 @@
-PORT
-    XorgBase-Main
 NAME
     Xgamma
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Utility to query and alter the gamma correction of a monitor
+    Reads or adjusts the gamma correction applied to an active X Window display.
 WEBSITE
     https://gitlab.freedesktop.org/xorg/app/xgamma
 DEPENDENCIES

@@ -1,5 +1,3 @@
-PORT
-    XorgBase-Main
 NAME
     Libxkbfile
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    XKB file handling routines
+    Reads and writes X keyboard configuration files for layout and keymap utilities.
 WEBSITE
     https://gitlab.freedesktop.org/xorg/lib/libxkbfile
 DEPENDENCIES

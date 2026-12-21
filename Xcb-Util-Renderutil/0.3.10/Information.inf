@@ -1,5 +1,3 @@
-PORT
-    XorgBase-Main
 NAME
     Xcb-Util-Renderutil
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    XCB convenience functions for the Render extension
+    Simplifies rendering operations and pixel format selection for XCB applications.
 WEBSITE
     https://gitlab.freedesktop.org/xorg/lib/libxcb-render-util
 DEPENDENCIES

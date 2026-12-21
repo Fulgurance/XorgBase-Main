@@ -1,5 +1,3 @@
-PORT
-    XorgBase-Main
 NAME
     Xwininfo
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Utility to print information about windows on an X server
+    Displays a window's geometry, visual attributes and position in the X window hierarchy.
 WEBSITE
     https://gitlab.freedesktop.org/xorg/app/xwininfo
 DEPENDENCIES

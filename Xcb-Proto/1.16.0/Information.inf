@@ -1,5 +1,3 @@
-PORT
-    XorgBase-Main
 NAME
     Xcb-Proto
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    XML-XCB protocol descriptions used by libxcb for the X11 protocol & extensions
+    Describes X protocol messages in XML for generating XCB client code and headers.
 WEBSITE
     https://gitlab.freedesktop.org/xorg/proto/xcbproto
 DEPENDENCIES

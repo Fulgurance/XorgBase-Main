@@ -1,5 +1,3 @@
-PORT
-    XorgBase-Main
 NAME
     Libdmx
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Xlib-based library for the DMX (Distributed Multihead X) extension
+    Queries display and input device information from distributed multihead X servers.
 WEBSITE
     https://gitlab.freedesktop.org/xorg/lib/libdmx
 DEPENDENCIES

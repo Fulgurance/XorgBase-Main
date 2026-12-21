@@ -1,5 +1,3 @@
-PORT
-    XorgBase-Main
 NAME
     LibXext
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Common X Extensions library
+    Exposes common X server extensions to programs using the Xlib client interface.
 WEBSITE
     https://gitlab.freedesktop.org/xorg/lib/libxext
 DEPENDENCIES

@@ -1,5 +1,3 @@
-PORT
-    XorgBase-Main
 NAME
     Xclock
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Analog / digital clock for X
+    Displays the current time in an analogue or digital clock window on an X display.
 WEBSITE
     https://gitlab.freedesktop.org/xorg/app/xclock
 DEPENDENCIES

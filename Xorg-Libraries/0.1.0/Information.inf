@@ -1,5 +1,3 @@
-PORT
-    XorgBase-Main
 NAME
     Xorg-Libraries
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Xorg libraries
+    Groups the client libraries required to build applications for the X Window System.
 WEBSITE
     https://www.x.org
 DEPENDENCIES

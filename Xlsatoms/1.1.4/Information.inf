@@ -1,5 +1,3 @@
-PORT
-    XorgBase-Main
 NAME
     Xlsatoms
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Utility to list interned atoms defined on X server
+    Lists named identifiers used for properties and selections on an X Window server.
 WEBSITE
     https://gitlab.freedesktop.org/xorg/app/xlsatoms
 DEPENDENCIES

@@ -1,5 +1,3 @@
-PORT
-    XorgBase-Main
 NAME
     Libxshmfence
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Shared memory 'SyncFence' synchronization primitive
+    Synchronises X server and client rendering operations through shared memory fences.
 WEBSITE
     https://gitlab.freedesktop.org/xorg/lib/libxshmfence
 DEPENDENCIES

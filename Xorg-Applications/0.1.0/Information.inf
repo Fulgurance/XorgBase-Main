@@ -1,5 +1,3 @@
-PORT
-    XorgBase-Main
 NAME
     Xorg-Applications
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Xorg applications
+    Groups common X11 applications and utilities into a single installation request.
 WEBSITE
     https://www.x.org
 DEPENDENCIES

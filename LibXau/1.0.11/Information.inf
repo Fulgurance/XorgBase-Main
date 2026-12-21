@@ -1,5 +1,3 @@
-PORT
-    XorgBase-Main
 NAME
     LibXau
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Functions for handling Xauthority files and entries
+    Reads and writes X server authentication records stored in authority files.
 WEBSITE
     https://gitlab.freedesktop.org/xorg/lib/libxau
 DEPENDENCIES

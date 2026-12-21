@@ -1,5 +1,3 @@
-PORT
-    XorgBase-Main
 NAME
     LibX11
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Core X11 protocol client library
+    Implements the core X Window client interface for windows, events and drawing operations.
 WEBSITE
     https://gitlab.freedesktop.org/xorg/lib/libx11
 DEPENDENCIES

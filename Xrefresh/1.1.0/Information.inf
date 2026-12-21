@@ -1,5 +1,3 @@
-PORT
-    XorgBase-Main
 NAME
     Xrefresh
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Utility to refresh all or part of an X screen
+    Requests a redraw of all visible windows on an X display to clear graphical artefacts.
 WEBSITE
     https://gitlab.freedesktop.org/xorg/app/xrefresh
 DEPENDENCIES

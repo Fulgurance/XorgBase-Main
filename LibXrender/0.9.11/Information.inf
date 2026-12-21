@@ -1,5 +1,3 @@
-PORT
-    XorgBase-Main
 NAME
     LibXrender
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Xlib library for the Render Extension to the X11 protocol
+    Exposes compositing and antialiased drawing operations through the X Render extension.
 WEBSITE
     https://gitlab.freedesktop.org/xorg/lib/libxrender
 DEPENDENCIES

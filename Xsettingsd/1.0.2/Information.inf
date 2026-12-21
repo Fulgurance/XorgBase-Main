@@ -1,5 +1,3 @@
-PORT
-    XorgBase-Main
 NAME
     Xsettingsd
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Configure X11 applications via XSETTINGS specification
+    Shares desktop preferences with X applications through the XSETTINGS protocol.
 WEBSITE
     https://codeberg.org/derat/xsettingsd
 DEPENDENCIES

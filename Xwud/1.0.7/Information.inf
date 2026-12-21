@@ -1,5 +1,3 @@
-PORT
-    XorgBase-Main
 NAME
     Xwud
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Utility to display an image in XWD format
+    Displays images captured in the X Window Dump format by screen capture utilities.
 WEBSITE
     https://gitlab.freedesktop.org/xorg/app/xwud
 DEPENDENCIES

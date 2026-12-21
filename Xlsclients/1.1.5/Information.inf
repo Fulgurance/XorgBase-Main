@@ -1,5 +1,3 @@
-PORT
-    XorgBase-Main
 NAME
     Xlsclients
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Utility to list client applications running on a display
+    Lists client applications and their command lines on an active X Window display.
 WEBSITE
     https://gitlab.freedesktop.org/xorg/app/xlsclients
 DEPENDENCIES

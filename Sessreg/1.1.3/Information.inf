@@ -1,5 +1,3 @@
-PORT
-    XorgBase-Main
 NAME
     Sessreg
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Utility to manage utmp & wtmp entries for X sessions
+    Updates login accounting records when graphical sessions begin or end on X11.
 WEBSITE
     https://gitlab.freedesktop.org/xorg/app/sessreg
 DEPENDENCIES

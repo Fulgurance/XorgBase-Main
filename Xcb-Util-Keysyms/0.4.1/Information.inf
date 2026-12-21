@@ -1,5 +1,3 @@
-PORT
-    XorgBase-Main
 NAME
     Xcb-Util-Keysyms
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Standard X key constants and conversion to/from keycodes
+    Converts X11 keyboard codes to key symbols for applications using the XCB library.
 WEBSITE
     https://gitlab.freedesktop.org/xorg/lib/libxcb-keysyms
 DEPENDENCIES
