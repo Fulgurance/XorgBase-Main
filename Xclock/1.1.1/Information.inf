@@ -9,4 +9,8 @@ DESCRIPTION
 WEBSITE
     https://gitlab.freedesktop.org/xorg/app/xclock
 DEPENDENCIES
-    @XorgBase-Main:Xorg-Libraries>=0.0.0
+    @XorgBase-Main:LibXaw>=1.0.15
+    @XorgBase-Main:LibXmu>=1.1.4
+    @XorgBase-Main:LibX11>=1.8.6
+    @XorgBase-Main:Xorgproto>=0.0.0-20230201
+    @XorgBase-Main:LibXt>=1.3.0

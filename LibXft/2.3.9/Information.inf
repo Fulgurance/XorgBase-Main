@@ -9,6 +9,7 @@ DESCRIPTION
 WEBSITE
     https://gitlab.freedesktop.org/xorg/lib/libxft
 DEPENDENCIES
+    @GraphicsLibraries-Main:Fontconfig>=2.14.2
     @XorgBase-Main:LibXrender>=0.9.11
     @XorgBase-Main:LibX11>=1.8.6
     @GraphicsLibraries-Main:FreeType>=2.13.1

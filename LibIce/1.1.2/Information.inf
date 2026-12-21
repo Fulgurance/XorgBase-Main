@@ -9,4 +9,5 @@ DESCRIPTION
 WEBSITE
     https://gitlab.freedesktop.org/xorg/lib/libice
 DEPENDENCIES
+    @XorgBase-Main:Xtrans>=1.5.0
     @XorgBase-Main:Xorgproto>=0.0.0-20230201

@@ -10,10 +10,21 @@ WEBSITE
     https://gitlab.freedesktop.org/xorg/xserver
 DEPENDENCIES
     @GraphicsLibraries-Main:Pixman>=0.42.2
-    @XorgBase-Main:Xorg-Fonts>=0.0.0(Font-Util)
+    @Fonts-Main:Font-Util>=1.4.0
+    @XorgBase-Main:Xorgproto>=0.0.0-20230201
+    @XorgBase-Main:Xtrans>=1.5.0
+    @XorgBase-Main:Libxkbfile>=1.1.2
+    @XorgBase-Main:LibXfont>=2.0.6
+    @XorgBase-Main:LibXau>=1.0.11
+    @XorgBase-Main:Libpciaccess>=0.17.0
     @XorgBase-Main:Xkeyboard-Config>=2.39.0
     @XorgBase-Main:Libxcvt>=0.1.2
 OPTIONS
+    name: Mesa
+    description: Build GLX support using Mesa OpenGL
+    dependencies:
+        @GraphicsLibraries-Main:Mesa>=23.1.6
+
     name: Elogind
     description: Enable elogind support
     active: true
@@ -37,7 +48,6 @@ OPTIONS
 
     name: Xwayland
     description: Enable xwayland support
-    active: true
     dependencies:
         @XorgBase-Main:Xwayland>=23.2.0
 

@@ -9,4 +9,5 @@ DESCRIPTION
 WEBSITE
     https://gitlab.freedesktop.org/alanc/cursors
 DEPENDENCIES
-    @XorgBase-Main:Xorg-Applications>=0.0.0
+    @XorgBase-Main:Xcursorgen>=1.0.8
+    @XorgBase-Main:LibXcursor>=1.2.1

@@ -9,4 +9,5 @@ DESCRIPTION
 WEBSITE
     https://gitlab.freedesktop.org/xorg/app/xinit
 DEPENDENCIES
-    @XorgBase-Main:Xorg-Libraries>=0.0.0
+    @XorgBase-Main:LibX11>=1.8.6
+    @XorgBase-Main:Xorgproto>=0.0.0-20230201
