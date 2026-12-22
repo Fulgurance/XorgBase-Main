@@ -24,19 +24,19 @@ class Target < ISM::Software
 
         libepoxyMode = Default::LibepoxyDisabled
 
-        if option(Default::Libepoxy)
+        if option(name: Default::Libepoxy)
             libepoxyMode = Default::LibepoxyEnabled
         end
 
         libtirpcMode = Default::LibtirpcDisabled
 
-        if option(Default::Libtirpc)
+        if option(name: Default::Libtirpc)
             libtirpcMode = Default::LibtirpcEnabled
         end
 
         glxMode = Default::GlxDisabled
 
-        if option(Default::Mesa)
+        if option(name: Default::Mesa)
             glxMode = Default::GlxEnabled
         end
 
@@ -50,7 +50,7 @@ class Target < ISM::Software
                                     -Dxdmcp=false                                       \
                                     -Dglamor=#{libepoxyMode}                            \
                                     -Dsecure-rpc=#{libtirpcMode}",
-                        path:       mainWorkDirectoryPath)
+                        path:       sourcePath)
     rescue ismFailure
         ISM::Error.propagate(ismFailure)
     end
@@ -58,7 +58,7 @@ class Target < ISM::Software
     def build
         super
 
-        runNinjaCommand(path: buildDirectoryPath)
+        runNinjaCommand(path: buildPath)
     rescue ismFailure
         ISM::Error.propagate(ismFailure)
     end
@@ -67,15 +67,15 @@ class Target < ISM::Software
         super
 
         runNinjaCommand(arguments:      "install",
-                        path:           buildDirectoryPath,
-                        environment:    {"DESTDIR" => "#{builtSoftwareDirectoryPath}#{rootPath}"})
+                        path:           buildPath,
+                        environment:    {"DESTDIR" => "#{stagedPath}"})
 
-        makeDirectory("#{builtSoftwareDirectoryPath}#{rootPath}etc/sysconfig")
+        createDirectory(path: "#{stagedPath}etc/sysconfig")
 
         createFilesData = <<-CODE
         /tmp/.X11-unix dir 1777 root root
         CODE
-        fileWriteData("#{builtSoftwareDirectoryPath}#{rootPath}etc/sysconfig/createfiles",createFilesData)
+        writeFile(path: "#{stagedPath}etc/sysconfig/createfiles",data: createFilesData)
     rescue ismFailure
         ISM::Error.propagate(ismFailure)
     end

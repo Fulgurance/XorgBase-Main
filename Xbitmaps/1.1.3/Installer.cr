@@ -3,18 +3,18 @@ class Target < ISM::Software
     def configure
         super
 
-        configureSource(arguments:  "--prefix=/usr          \
+        runConfigureCommand(arguments:  "--prefix=/usr          \
                                     --sysconfdir=/etc       \
                                     --localstatedir=/var    \
                                     --disable-static",
-                        path:       buildDirectoryPath)
+                        path:       buildPath)
     end
     
     def prepareInstallation
         super
 
-        makeSource( arguments:  "DESTDIR=#{builtSoftwareDirectoryPath}#{rootPath} install",
-                    path:       buildDirectoryPath)
+        runMakeCommand( arguments:  "DESTDIR=#{stagedPath} install",
+                    path:       buildPath)
     end
 
 end

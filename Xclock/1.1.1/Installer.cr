@@ -7,12 +7,12 @@ class Target < ISM::Software
     def configure
         super
 
-        configureSource(arguments:  "--prefix=/usr          \
+        runConfigureCommand(arguments:  "--prefix=/usr          \
                                     #{Default::PlatformOptions} \
                                     --sysconfdir=/etc       \
                                     --localstatedir=/var    \
                                     --disable-static",
-                        path:       buildDirectoryPath)
+                        path:       buildPath)
     rescue ismFailure
         ISM::Error.propagate(ismFailure)
     end
@@ -20,7 +20,7 @@ class Target < ISM::Software
     def build
         super
 
-        makeSource(path: buildDirectoryPath)
+        runMakeCommand(path: buildPath)
     rescue ismFailure
         ISM::Error.propagate(ismFailure)
     end
@@ -28,8 +28,8 @@ class Target < ISM::Software
     def prepareInstallation
         super
 
-        makeSource( arguments:  "DESTDIR=#{builtSoftwareDirectoryPath}#{rootPath} install",
-                    path:       buildDirectoryPath)
+        runMakeCommand( arguments:  "DESTDIR=#{stagedPath} install",
+                    path:       buildPath)
     rescue ismFailure
         ISM::Error.propagate(ismFailure)
     end

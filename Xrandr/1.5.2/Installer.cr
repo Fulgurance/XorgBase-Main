@@ -3,26 +3,26 @@ class Target < ISM::Software
     def configure
         super
 
-        configureSource(arguments:  "--prefix=/usr          \
+        runConfigureCommand(arguments:  "--prefix=/usr          \
                                     --sysconfdir=/etc       \
                                     --localstatedir=/var    \
                                     --disable-static",
-                        path:       buildDirectoryPath)
+                        path:       buildPath)
     end
 
     def build
         super
 
-        makeSource(path: buildDirectoryPath)
+        runMakeCommand(path: buildPath)
     end
 
     def prepareInstallation
         super
 
-        makeSource( arguments:  "DESTDIR=#{builtSoftwareDirectoryPath}#{rootPath} install",
-                    path:       buildDirectoryPath)
+        runMakeCommand( arguments:  "DESTDIR=#{stagedPath} install",
+                    path:       buildPath)
 
-        deleteFile("#{builtSoftwareDirectoryPath}#{rootPath}/usr/bin/xkeystone")
+        deleteFile(path: "#{stagedPath}/usr/bin/xkeystone")
     end
 
 end

@@ -13,24 +13,24 @@ class Target < ISM::Software
                                     #{@buildDirectoryNames["MainBuild"]}                        \
                                     --prefix=/usr                                               \
                                     --buildtype=release                                         \
-                                    -Denable-x11=#{option("Libxcb") ? "true" : "false"}         \
-                                    -Denable-wayland=#{option("Wayland") ? "true" : "false"}    \
+                                    -Denable-x11=#{option(name: "Libxcb") ? "true" : "false"}         \
+                                    -Denable-wayland=#{option(name: "Wayland") ? "true" : "false"}    \
                                     -Denable-docs=false",
-                        path:       mainWorkDirectoryPath)
+                        path:       sourcePath)
     end
     
     def build
         super
 
-        runNinjaCommand(path: buildDirectoryPath)
+        runNinjaCommand(path: buildPath)
     end
     
     def prepareInstallation
         super
 
         runNinjaCommand(arguments:      "install",
-                        path:           buildDirectoryPath,
-                        environment:    {"DESTDIR" => "#{builtSoftwareDirectoryPath}#{rootPath}"})
+                        path:           buildPath,
+                        environment:    {"DESTDIR" => "#{stagedPath}"})
     end
 
 end

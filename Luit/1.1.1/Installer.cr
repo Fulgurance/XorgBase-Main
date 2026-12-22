@@ -3,7 +3,7 @@ class Target < ISM::Software
     def prepare
         super
 
-        fileReplaceText(path:       "#{buildDirectoryPath}configure",
+        replaceFileText(path:       "#{buildPath}configure",
                         text:       "OS_CFLAGS=\"-D_XOPEN_SOURCE=500\"",
                         newText:    "OS_CFLAGS=\"-D_XOPEN_SOURCE=600\"")
     end
@@ -11,23 +11,23 @@ class Target < ISM::Software
     def configure
         super
 
-        configureSource(arguments:  "--prefix=/usr      \
+        runConfigureCommand(arguments:  "--prefix=/usr      \
                                     --sysconfdir=/etc   \
                                     --localstatedir=/var",
-                        path:       buildDirectoryPath)
+                        path:       buildPath)
     end
     
     def build
         super
 
-        makeSource(path: buildDirectoryPath)
+        runMakeCommand(path: buildPath)
     end
     
     def prepareInstallation
         super
 
-        makeSource( arguments:  "DESTDIR=#{builtSoftwareDirectoryPath}#{rootPath} install",
-                    path:       buildDirectoryPath)
+        runMakeCommand( arguments:  "DESTDIR=#{stagedPath} install",
+                    path:       buildPath)
     end
 
 end

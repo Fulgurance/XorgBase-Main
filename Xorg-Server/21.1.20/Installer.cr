@@ -27,25 +27,25 @@ class Target < ISM::Software
 
         libepoxyMode = Default::LibepoxyDisabled
 
-        if option(Default::Libepoxy)
+        if option(name: Default::Libepoxy)
             libepoxyMode = Default::LibepoxyEnabled
         end
 
         libXdmcpMode = Default::LibXdmcpDisabled
 
-        if option(Default::LibXdmcp)
+        if option(name: Default::LibXdmcp)
             libXdmcpMode = Default::LibXdmcpEnabled
         end
 
         libtirpcMode = Default::LibtirpcDisabled
 
-        if option(Default::Libtirpc)
+        if option(name: Default::Libtirpc)
             libtirpcMode = Default::LibtirpcEnabled
         end
 
         glxMode = Default::GlxDisabled
 
-        if option(Default::Mesa)
+        if option(name: Default::Mesa)
             glxMode = Default::GlxEnabled
         end
 
@@ -60,7 +60,7 @@ class Target < ISM::Software
                                     -Dxdmcp=#{libXdmcpMode}                                 \
                                     -Dsecure-rpc=#{libtirpcMode}                            \
                                     -Dxkb_output_dir=/var/lib/xkb",
-                        path:       mainWorkDirectoryPath)
+                        path:       sourcePath)
     rescue ismFailure
         ISM::Error.propagate(ismFailure)
     end
@@ -68,7 +68,7 @@ class Target < ISM::Software
     def build
         super
 
-        runNinjaCommand(path: buildDirectoryPath)
+        runNinjaCommand(path: buildPath)
     rescue ismFailure
         ISM::Error.propagate(ismFailure)
     end
@@ -77,24 +77,24 @@ class Target < ISM::Software
         super
 
         runNinjaCommand(arguments:      "install",
-                        path:           buildDirectoryPath,
-                        environment:    {"DESTDIR" => "#{builtSoftwareDirectoryPath}#{rootPath}"})
+                        path:           buildPath,
+                        environment:    {"DESTDIR" => "#{stagedPath}"})
 
-        makeDirectory("#{builtSoftwareDirectoryPath}#{rootPath}etc/X11/xorg.conf.d")
-        makeDirectory("#{builtSoftwareDirectoryPath}#{rootPath}etc/sysconfig")
+        createDirectory(path: "#{stagedPath}etc/X11/xorg.conf.d")
+        createDirectory(path: "#{stagedPath}etc/sysconfig")
 
-        if File.exists?("#{rootPath}etc/sysconfig/createfiles")
-            copyFile(   "/etc/sysconfig/createfiles",
-                        "#{builtSoftwareDirectoryPath}#{rootPath}etc/sysconfig/createfiles")
+        if pathExists?(path: "/etc/sysconfig/createfiles", type: :target)
+            copyFile(   path: "/etc/sysconfig/createfiles",
+                        targetPath: "#{stagedPath}etc/sysconfig/createfiles")
         else
-            generateEmptyFile("#{builtSoftwareDirectoryPath}#{rootPath}etc/sysconfig/createfiles")
+            createFile(path: "#{stagedPath}etc/sysconfig/createfiles")
         end
 
         createFilesData = <<-CODE
         /tmp/.ICE-unix dir 1777 root root
         /tmp/.X11-unix dir 1777 root root
         CODE
-        fileUpdateContent("#{builtSoftwareDirectoryPath}#{rootPath}etc/sysconfig/createfiles",createFilesData)
+        addMissingFileContent(path: "#{stagedPath}etc/sysconfig/createfiles",data: createFilesData)
     rescue ismFailure
         ISM::Error.propagate(ismFailure)
     end
