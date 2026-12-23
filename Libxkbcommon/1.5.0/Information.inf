@@ -9,6 +9,7 @@ DESCRIPTION
 WEBSITE
     https://github.com/xkbcommon/libxkbcommon
 DEPENDENCIES
+    @ProgrammingTools-Main:Meson>=1.6.0
     @XorgBase-Main:Xkeyboard-Config>=2.39.0
 OPTIONS
     name: Libxcb

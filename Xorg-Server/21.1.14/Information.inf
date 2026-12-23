@@ -9,6 +9,7 @@ DESCRIPTION
 WEBSITE
     https://gitlab.freedesktop.org/xorg/xserver
 DEPENDENCIES
+    @ProgrammingTools-Main:Meson>=1.6.0
     @GraphicsLibraries-Main:Pixman>=0.42.2
     @Fonts-Main:Font-Util>=1.4.0
     @XorgBase-Main:Xorgproto>=0.0.0-20230201
