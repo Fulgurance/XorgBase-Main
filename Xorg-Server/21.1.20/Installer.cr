@@ -81,20 +81,6 @@ class Target < ISM::Software
                         environment:    {"DESTDIR" => "#{stagedPath}"})
 
         createDirectory(path: "#{stagedPath}etc/X11/xorg.conf.d")
-        createDirectory(path: "#{stagedPath}etc/sysconfig")
-
-        if pathExists?(path: "/etc/sysconfig/createfiles", type: :target)
-            copyFile(   path: "/etc/sysconfig/createfiles",
-                        targetPath: "#{stagedPath}etc/sysconfig/createfiles")
-        else
-            createFile(path: "#{stagedPath}etc/sysconfig/createfiles")
-        end
-
-        createFilesData = <<-CODE
-        /tmp/.ICE-unix dir 1777 root root
-        /tmp/.X11-unix dir 1777 root root
-        CODE
-        addMissingFileContent(path: "#{stagedPath}etc/sysconfig/createfiles",data: createFilesData)
     rescue ismFailure
         ISM::Error.propagate(ismFailure)
     end

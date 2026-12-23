@@ -22,6 +22,14 @@ class Target < ISM::Software
 
         runMakeCommand( arguments:  "DESTDIR=#{stagedPath} install",
                     path:       buildPath)
+
+        createDirectory(path: "#{stagedPath}etc/sysconfig")
+
+        createFilesData = <<-CODE
+        /tmp/.ICE-unix dir 1777 root root
+        /tmp/.X11-unix dir 1777 root root
+        CODE
+        writeFile(path: "#{stagedPath}etc/sysconfig/createfiles", data: createFilesData)
     end
 
 end

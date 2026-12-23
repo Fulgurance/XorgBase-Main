@@ -69,13 +69,6 @@ class Target < ISM::Software
         runNinjaCommand(arguments:      "install",
                         path:           buildPath,
                         environment:    {"DESTDIR" => "#{stagedPath}"})
-
-        createDirectory(path: "#{stagedPath}etc/sysconfig")
-
-        createFilesData = <<-CODE
-        /tmp/.X11-unix dir 1777 root root
-        CODE
-        writeFile(path: "#{stagedPath}etc/sysconfig/createfiles",data: createFilesData)
     rescue ismFailure
         ISM::Error.propagate(ismFailure)
     end
