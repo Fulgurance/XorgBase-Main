@@ -12,3 +12,13 @@ DEPENDENCIES
     @XorgBase-Main:LibX11>=1.8.6
     @XorgBase-Main:LibXext>=1.3.5
     @XorgBase-Main:LibXi>=1.8.1
+ALLOWEDLOCALTOOLS
+    name: Configure
+    type: Script
+    location: Source
+    path: configure
+    phases: Configure
+ALLOWEDARGUMENTS
+    tool: Configure
+    sequence: --prefix=/usr --sysconfdir=/etc --localstatedir=/var --disable-static --docdir=/usr/share/doc/${versionName}
+    phases: Configure

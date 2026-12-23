@@ -25,3 +25,13 @@ OPTIONS
     description: Enable libxslt support
     dependencies:
         @BaseLibraries-Main:Libxslt>=1.1.38
+ALLOWEDLOCALTOOLS
+    name: Configure
+    type: Script
+    location: Source
+    path: configure
+    phases: Configure
+ALLOWEDARGUMENTS
+    tool: Configure
+    sequence: --prefix=/usr --sysconfdir=/etc --localstatedir=/var --disable-static --without-doxygen --docdir=/usr/share/doc/${versionName}
+    phases: Configure

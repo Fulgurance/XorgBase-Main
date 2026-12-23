@@ -13,3 +13,13 @@ DEPENDENCIES
     @XorgBase-Main:Libxkbfile>=1.1.2
     @XorgBase-Main:LibX11>=1.8.6
     @XorgBase-Main:LibXrandr>=1.5.3
+ALLOWEDLOCALTOOLS
+    name: Configure
+    type: Script
+    location: Source
+    path: configure
+    phases: Configure
+ALLOWEDARGUMENTS
+    tool: Configure
+    sequence: --prefix=/usr --sysconfdir=/etc --localstatedir=/var --disable-static
+    phases: Configure

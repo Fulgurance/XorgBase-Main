@@ -11,3 +11,13 @@ WEBSITE
 DEPENDENCIES
     @XorgBase-Main:Xorgproto>=0.0.0-20230201
     @XorgBase-Main:LibX11>=1.8.6
+ALLOWEDLOCALTOOLS
+    name: Configure
+    type: Script
+    location: Source
+    path: configure
+    phases: Configure
+ALLOWEDARGUMENTS
+    tool: Configure
+    sequence: --prefix=/usr --sysconfdir=/etc --localstatedir=/var --disable-static --disable-open-zfile --docdir=/usr/share/doc/${versionName}
+    phases: Configure

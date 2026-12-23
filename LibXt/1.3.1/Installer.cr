@@ -3,13 +3,14 @@ class Target < ISM::Software
     def configure
         super
 
-        runConfigureCommand(arguments:  "--prefix=/usr                          \
-                                    --sysconfdir=/etc                       \
-                                    --localstatedir=/var                    \
-                                    --disable-static                        \
-                                    --docdir=/usr/share/doc/#{versionName}  \
-                                    --with-appdefaultdir=/etc/X11/app-defaults",
-                        path:       buildPath)
+        runLocalTool(name: "Configure",
+                     arguments: "--prefix=/usr                          \
+                                 --sysconfdir=/etc                       \
+                                 --localstatedir=/var                    \
+                                 --disable-static                        \
+                                 --docdir=/usr/share/doc/#{versionName}  \
+                                 --with-appdefaultdir=/etc/X11/app-defaults",
+                     path: buildPath)
     end
     
     def build

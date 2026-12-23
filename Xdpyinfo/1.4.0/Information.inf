@@ -15,3 +15,13 @@ DEPENDENCIES
     @XorgBase-Main:LibXtst>=1.2.4
     @XorgBase-Main:Libxcb>=1.16.0
     @XorgBase-Main:Xorgproto>=0.0.0-20230201
+ALLOWEDLOCALTOOLS
+    name: Configure
+    type: Script
+    location: Source
+    path: configure
+    phases: Configure
+ALLOWEDARGUMENTS
+    tool: Configure
+    sequence: --prefix=/usr --sysconfdir=/etc --localstatedir=/var --disable-static
+    phases: Configure

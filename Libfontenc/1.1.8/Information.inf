@@ -10,3 +10,13 @@ WEBSITE
     https://gitlab.freedesktop.org/xorg/lib/libfontenc
 DEPENDENCIES
     @XorgBase-Main:Xorgproto>=0.0.0-20230201
+ALLOWEDLOCALTOOLS
+    name: Configure
+    type: Script
+    location: Source
+    path: configure
+    phases: Configure
+ALLOWEDARGUMENTS
+    tool: Configure
+    sequence: --prefix=/usr --sysconfdir=/etc --localstatedir=/var --disable-static --docdir=/usr/share/doc/${versionName}
+    phases: Configure

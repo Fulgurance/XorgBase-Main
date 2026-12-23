@@ -7,12 +7,13 @@ class Target < ISM::Software
     def configure
         super
 
-        runConfigureCommand(arguments:  "--prefix=/usr          \
-                                    #{Default::PlatformOptions} \
-                                    --sysconfdir=/etc       \
-                                    --localstatedir=/var    \
-                                    --disable-static",
-                        path:       buildPath)
+        runLocalTool(name: "Configure",
+                     arguments: "--prefix=/usr          \
+                                 #{Default::PlatformOptions} \
+                                 --sysconfdir=/etc       \
+                                 --localstatedir=/var    \
+                                 --disable-static",
+                     path: buildPath)
     rescue ismFailure
         ISM::Error.propagate(ismFailure)
     end

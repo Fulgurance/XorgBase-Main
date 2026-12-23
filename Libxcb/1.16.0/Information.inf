@@ -16,3 +16,13 @@ OPTIONS
     description: Enable libXdmcp support
     dependencies:
         @XorgBase-Main:LibXdmcp>=1.1.4
+ALLOWEDLOCALTOOLS
+    name: Configure
+    type: Script
+    location: Source
+    path: configure
+    phases: Configure
+ALLOWEDARGUMENTS
+    tool: Configure
+    sequence: --prefix=/usr --sysconfdir=/etc --localstatedir=/var --disable-static --without-doxygen --docdir=/usr/share/doc/${versionName}
+    phases: Configure

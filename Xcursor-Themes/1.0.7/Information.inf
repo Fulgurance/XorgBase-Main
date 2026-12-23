@@ -11,3 +11,13 @@ WEBSITE
 DEPENDENCIES
     @XorgBase-Main:Xcursorgen>=1.0.8
     @XorgBase-Main:LibXcursor>=1.2.1
+ALLOWEDLOCALTOOLS
+    name: Configure
+    type: Script
+    location: Source
+    path: configure
+    phases: Configure
+ALLOWEDARGUMENTS
+    tool: Configure
+    sequence: --prefix=/usr --sysconfdir=/etc --localstatedir=/var --disable-static
+    phases: Configure

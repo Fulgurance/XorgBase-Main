@@ -49,7 +49,7 @@ class Target < ISM::Software
             glxMode = Default::GlxEnabled
         end
 
-        runMesonCommand(arguments:  "setup                                                  \
+        runMesonCommand(arguments:  "setup --wrap-mode=nofallback                                                  \
                                     --reconfigure                                           \
                                     #{@buildDirectoryNames["MainBuild"]}                    \
                                     --prefix=/usr                                           \

@@ -40,7 +40,7 @@ class Target < ISM::Software
             platformOptions = Default::Enabled
         end
 
-        runMesonCommand(arguments:  "setup                                  \
+        runMesonCommand(arguments:  "setup --wrap-mode=nofallback                                  \
                                     --reconfigure                           \
                                     #{@buildDirectoryNames["MainBuild"]}    \
                                     --prefix=/usr                           \

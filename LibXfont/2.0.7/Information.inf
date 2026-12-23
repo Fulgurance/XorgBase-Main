@@ -13,3 +13,13 @@ DEPENDENCIES
     @XorgBase-Main:Xorgproto>=0.0.0-20230201
     @XorgBase-Main:Libfontenc>=1.1.7
     @GraphicsLibraries-Main:FreeType>=2.13.1
+ALLOWEDLOCALTOOLS
+    name: Configure
+    type: Script
+    location: Source
+    path: configure
+    phases: Configure
+ALLOWEDARGUMENTS
+    tool: Configure
+    sequence: --prefix=/usr --sysconfdir=/etc --localstatedir=/var --disable-static --docdir=/usr/share/doc/${versionName} --disable-devel-docs
+    phases: Configure
