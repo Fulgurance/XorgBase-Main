@@ -9,7 +9,7 @@ DESCRIPTION
 WEBSITE
     https://gitlab.freedesktop.org/xorg/lib/libxcb-util
 DEPENDENCIES
-    @XorgBase-Main:Libxcb>=1.16.0
+    @XorgBase-Main:Libxcb>=1.16
 ALLOWEDLOCALTOOLS
     name: Configure
     type: Script

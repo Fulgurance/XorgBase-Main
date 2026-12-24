@@ -12,7 +12,7 @@ DEPENDENCIES
     @GraphicsLibraries-Main:LibSm>=1.2.4
     @XorgBase-Main:LibIce>=1.1.1
     @XorgBase-Main:LibX11>=1.8.6
-    @XorgBase-Main:Xorgproto>=0.0.0-20230201
+    @XorgBase-Main:Xorgproto>=2023.2
     @XorgBase-Main:Xcb-Proto>=1.16.0
 ALLOWEDLOCALTOOLS
     name: Configure

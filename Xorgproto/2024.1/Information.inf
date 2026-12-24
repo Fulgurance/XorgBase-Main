@@ -1,0 +1,13 @@
+NAME
+    Xorgproto
+VERSION
+    2024.1
+ARCHITECTURES
+    x86_64
+DESCRIPTION
+    Defines protocol structures and constants shared by X server and client libraries.
+WEBSITE
+    https://gitlab.freedesktop.org/xorg/proto/xorgproto
+DEPENDENCIES
+    @XorgBase-Main:Util-Macros>=1.20.0
+    @ProgrammingTools-Main:Meson>=1.6.0

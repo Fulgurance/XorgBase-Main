@@ -13,7 +13,7 @@ DEPENDENCIES
     @XorgBase-Main:LibXrandr>=1.5.3
     @XorgBase-Main:LibXrender>=0.9.11
     @XorgBase-Main:LibX11>=1.8.6
-    @XorgBase-Main:Xorgproto>=0.0.0-20230201
+    @XorgBase-Main:Xorgproto>=2023.2
 ALLOWEDLOCALTOOLS
     name: Configure
     type: Script

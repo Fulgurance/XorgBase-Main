@@ -10,7 +10,7 @@ WEBSITE
     https://gitlab.freedesktop.org/xorg/app/xcursorgen
 DEPENDENCIES
     @GraphicsLibraries-Main:Libpng>=1.6.40
-    @XorgBase-Main:Xorgproto>=0.0.0-20230201
+    @XorgBase-Main:Xorgproto>=2023.2
     @SystemBase-Main:SystemBase>=0.2.0
     @XorgBase-Main:LibX11>=1.8.6
     @XorgBase-Main:LibXcursor>=1.2.1

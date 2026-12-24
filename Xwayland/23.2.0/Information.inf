@@ -12,8 +12,8 @@ DEPENDENCIES
     @ProgrammingTools-Main:Meson>=1.6.0
     @XorgBase-Main:Libxcvt>=0.1.2
     @GraphicsLibraries-Main:Pixman>=0.42.2
-    @GraphicsLibraries-Main:Wayland-Protocols>=1.32.0
-    @XorgBase-Main:Xorgproto>=0.0.0-20230201
+    @GraphicsLibraries-Main:Wayland-Protocols>=1.32
+    @XorgBase-Main:Xorgproto>=2023.2
     @XorgBase-Main:Xtrans>=1.5.0
     @XorgBase-Main:Libxkbfile>=1.1.2
     @XorgBase-Main:LibXfont>=2.0.6

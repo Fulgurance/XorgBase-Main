@@ -9,7 +9,7 @@ DESCRIPTION
 WEBSITE
     https://gitlab.freedesktop.org/xorg/lib/libfontenc
 DEPENDENCIES
-    @XorgBase-Main:Xorgproto>=0.0.0-20230201
+    @XorgBase-Main:Xorgproto>=2023.2
 ALLOWEDLOCALTOOLS
     name: Configure
     type: Script

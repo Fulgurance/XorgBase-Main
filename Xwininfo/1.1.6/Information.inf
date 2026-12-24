@@ -10,7 +10,7 @@ WEBSITE
     https://gitlab.freedesktop.org/xorg/app/xwininfo
 DEPENDENCIES
     @SystemBase-Main:SystemBase>=0.2.0
-    @XorgBase-Main:Libxcb>=1.16.0
+    @XorgBase-Main:Libxcb>=1.16
     @XorgBase-Main:LibX11>=1.8.6
 ALLOWEDLOCALTOOLS
     name: Configure

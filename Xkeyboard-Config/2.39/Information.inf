@@ -1,0 +1,12 @@
+NAME
+    Xkeyboard-Config
+VERSION
+    2.39
+ARCHITECTURES
+    x86_64
+DESCRIPTION
+    Defines keyboard models, layouts and language variants for X11 and Wayland sessions.
+WEBSITE
+    https://gitlab.freedesktop.org/xkeyboard-config/xkeyboard-config
+DEPENDENCIES
+    @ProgrammingTools-Main:Meson>=1.6.0

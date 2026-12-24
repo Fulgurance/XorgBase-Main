@@ -10,7 +10,7 @@ WEBSITE
     https://gitlab.freedesktop.org/xorg/app/xlsclients
 DEPENDENCIES
     @SystemBase-Main:SystemBase>=0.2.0
-    @XorgBase-Main:Libxcb>=1.16.0
+    @XorgBase-Main:Libxcb>=1.16
 ALLOWEDLOCALTOOLS
     name: Configure
     type: Script

@@ -13,8 +13,8 @@ DEPENDENCIES
     @XorgBase-Main:LibXext>=1.3.5
     @XorgBase-Main:LibX11>=1.8.6
     @XorgBase-Main:LibXtst>=1.2.4
-    @XorgBase-Main:Libxcb>=1.16.0
-    @XorgBase-Main:Xorgproto>=0.0.0-20230201
+    @XorgBase-Main:Libxcb>=1.16
+    @XorgBase-Main:Xorgproto>=2023.2
 ALLOWEDLOCALTOOLS
     name: Configure
     type: Script
