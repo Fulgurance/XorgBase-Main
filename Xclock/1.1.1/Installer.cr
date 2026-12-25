@@ -14,16 +14,12 @@ class Target < ISM::Software
                                  --localstatedir=/var    \
                                  --disable-static",
                      path: buildPath)
-    rescue ismFailure
-        ISM::Error.propagate(ismFailure)
     end
 
     def build
         super
 
         runMakeCommand(path: buildPath)
-    rescue ismFailure
-        ISM::Error.propagate(ismFailure)
     end
 
     def prepareInstallation
@@ -31,8 +27,6 @@ class Target < ISM::Software
 
         runMakeCommand( arguments:  "DESTDIR=#{stagedPath} install",
                     path:       buildPath)
-    rescue ismFailure
-        ISM::Error.propagate(ismFailure)
     end
 
 end

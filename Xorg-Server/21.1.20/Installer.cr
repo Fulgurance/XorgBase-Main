@@ -18,8 +18,6 @@ class Target < ISM::Software
     def prepare
         @buildDirectory = true
         super
-    rescue ismFailure
-        ISM::Error.propagate(ismFailure)
     end
 
     def configure
@@ -61,16 +59,12 @@ class Target < ISM::Software
                                     -Dsecure-rpc=#{libtirpcMode}                            \
                                     -Dxkb_output_dir=/var/lib/xkb",
                         path:       sourcePath)
-    rescue ismFailure
-        ISM::Error.propagate(ismFailure)
     end
 
     def build
         super
 
         runNinjaCommand(path: buildPath)
-    rescue ismFailure
-        ISM::Error.propagate(ismFailure)
     end
 
     def prepareInstallation
@@ -81,8 +75,6 @@ class Target < ISM::Software
                         environment:    {"DESTDIR" => "#{stagedPath}"})
 
         createDirectory(path: "#{stagedPath}etc/X11/xorg.conf.d")
-    rescue ismFailure
-        ISM::Error.propagate(ismFailure)
     end
 
 end
