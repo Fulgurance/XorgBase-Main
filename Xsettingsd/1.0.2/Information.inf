@@ -12,9 +12,15 @@ DEPENDENCIES
     @XorgBase-Main:LibX11>=1.8.6
 BUILDDEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.27.2
+
     @XorgBase-Main:LibX11>=1.8.6
+
     @Shells-Main:Bash
+
     @ProgrammingTools-Main:Binutils
+
     @Utilities-Main:Coreutils
+
     @ProgrammingTools-Main:Gcc
+
     @ProgrammingTools-Main:Make

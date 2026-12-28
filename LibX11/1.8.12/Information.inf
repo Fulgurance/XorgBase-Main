@@ -10,16 +10,25 @@ WEBSITE
     https://gitlab.freedesktop.org/xorg/lib/libx11
 DEPENDENCIES
     @XorgBase-Main:Xtrans>=1.5.0
+
     @XorgBase-Main:Xorgproto>=2023.2
+
     @XorgBase-Main:Libxcb>=1.16
 BUILDDEPENDENCIES
     @XorgBase-Main:Xtrans>=1.5.0
+
     @XorgBase-Main:Xorgproto>=2023.2
+
     @XorgBase-Main:Libxcb>=1.16
+
     @Shells-Main:Bash
+
     @ProgrammingTools-Main:Binutils
+
     @Utilities-Main:Coreutils
+
     @ProgrammingTools-Main:Gcc
+
     @ProgrammingTools-Main:Make
 ALLOWEDLOCALTOOLS
     name: Configure

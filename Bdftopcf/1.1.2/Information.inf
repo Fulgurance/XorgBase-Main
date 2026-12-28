@@ -12,12 +12,19 @@ DEPENDENCIES
     @XorgBase-Main:Xcursor-Themes>=1.0.7
 BUILDDEPENDENCIES
     @XorgBase-Main:Xcursor-Themes>=1.0.7
+
     @ProgrammingTools-Main:Autoconf
+
     @ProgrammingTools-Main:Automake
+
     @Shells-Main:Bash
+
     @ProgrammingTools-Main:Binutils
+
     @Utilities-Main:Coreutils
+
     @ProgrammingTools-Main:Gcc
+
     @ProgrammingTools-Main:Make
 ALLOWEDLOCALTOOLS
     name: Configure

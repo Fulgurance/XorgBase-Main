@@ -10,14 +10,21 @@ WEBSITE
     https://gitlab.freedesktop.org/xorg/app/xlsclients
 DEPENDENCIES
     @SystemBase-Main:SystemBase>=0.2.0
+
     @XorgBase-Main:Libxcb>=1.16
 BUILDDEPENDENCIES
     @SystemBase-Main:SystemBase>=0.2.0
+
     @XorgBase-Main:Libxcb>=1.16
+
     @Shells-Main:Bash
+
     @ProgrammingTools-Main:Binutils
+
     @Utilities-Main:Coreutils
+
     @ProgrammingTools-Main:Gcc
+
     @ProgrammingTools-Main:Make
 ALLOWEDLOCALTOOLS
     name: Configure

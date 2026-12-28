@@ -12,9 +12,13 @@ DEPENDENCIES
     @XorgBase-Main:Xkeyboard-Config>=2.39
 BUILDDEPENDENCIES
     @ProgrammingTools-Main:Meson>=1.6.0
+
     @XorgBase-Main:Xkeyboard-Config>=2.39
+
     @ProgrammingTools-Main:Binutils
+
     @ProgrammingTools-Main:Gcc
+
     @ProgrammingTools-Main:Ninja
 OPTIONS
     name: Libxcb

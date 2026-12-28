@@ -12,10 +12,15 @@ DEPENDENCIES
     @XorgBase-Main:Libxcb>=1.14.0
 BUILDDEPENDENCIES
     @XorgBase-Main:Libxcb>=1.14.0
+
     @Shells-Main:Bash
+
     @ProgrammingTools-Main:Binutils
+
     @Utilities-Main:Coreutils
+
     @ProgrammingTools-Main:Gcc
+
     @ProgrammingTools-Main:Make
 ALLOWEDLOCALTOOLS
     name: Configure

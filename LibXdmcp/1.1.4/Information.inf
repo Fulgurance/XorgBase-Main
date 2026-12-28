@@ -12,10 +12,15 @@ DEPENDENCIES
     @XorgBase-Main:Xorgproto>=2023.2
 BUILDDEPENDENCIES
     @XorgBase-Main:Xorgproto>=2023.2
+
     @Shells-Main:Bash
+
     @ProgrammingTools-Main:Binutils
+
     @Utilities-Main:Coreutils
+
     @ProgrammingTools-Main:Gcc
+
     @ProgrammingTools-Main:Make
 OPTIONS
     name: Xmlto

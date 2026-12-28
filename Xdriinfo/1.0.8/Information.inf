@@ -12,10 +12,15 @@ DEPENDENCIES
     @GraphicsLibraries-Main:Mesa>=23.1.6
 BUILDDEPENDENCIES
     @GraphicsLibraries-Main:Mesa>=23.1.6
+
     @Shells-Main:Bash
+
     @ProgrammingTools-Main:Binutils
+
     @Utilities-Main:Coreutils
+
     @ProgrammingTools-Main:Gcc
+
     @ProgrammingTools-Main:Make
 ALLOWEDLOCALTOOLS
     name: Configure

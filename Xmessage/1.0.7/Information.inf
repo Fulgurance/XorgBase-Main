@@ -10,16 +10,25 @@ WEBSITE
     https://gitlab.freedesktop.org/xorg/app/xmessage
 DEPENDENCIES
     @SystemBase-Main:SystemBase>=0.2.0
+
     @XorgBase-Main:LibXaw>=1.0.15
 BUILDDEPENDENCIES
     @SystemBase-Main:SystemBase>=0.2.0
+
     @XorgBase-Main:LibXaw>=1.0.15
+
     @ProgrammingTools-Main:Autoconf
+
     @ProgrammingTools-Main:Automake
+
     @Shells-Main:Bash
+
     @ProgrammingTools-Main:Binutils
+
     @Utilities-Main:Coreutils
+
     @ProgrammingTools-Main:Gcc
+
     @ProgrammingTools-Main:Make
 ALLOWEDLOCALTOOLS
     name: Configure

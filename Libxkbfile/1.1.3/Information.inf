@@ -12,12 +12,19 @@ DEPENDENCIES
     @XorgBase-Main:LibX11>=1.8.6
 BUILDDEPENDENCIES
     @XorgBase-Main:LibX11>=1.8.6
+
     @ProgrammingTools-Main:Autoconf
+
     @ProgrammingTools-Main:Automake
+
     @Shells-Main:Bash
+
     @ProgrammingTools-Main:Binutils
+
     @Utilities-Main:Coreutils
+
     @ProgrammingTools-Main:Gcc
+
     @ProgrammingTools-Main:Make
 ALLOWEDLOCALTOOLS
     name: Configure
