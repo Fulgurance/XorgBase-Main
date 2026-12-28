@@ -8,5 +8,8 @@ DESCRIPTION
     Discovers PCI devices and accesses their resources through a portable C interface.
 WEBSITE
     https://gitlab.freedesktop.org/xorg/lib/libpciaccess
-DEPENDENCIES
+BUILDDEPENDENCIES
     @ProgrammingTools-Main:Meson>=1.6.0
+    @ProgrammingTools-Main:Binutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Ninja

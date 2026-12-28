@@ -13,6 +13,16 @@ DEPENDENCIES
     @XorgBase-Main:LibXrender>=0.9.11
     @XorgBase-Main:LibX11>=1.8.6
     @GraphicsLibraries-Main:FreeType>=2.13.1
+BUILDDEPENDENCIES
+    @GraphicsLibraries-Main:Fontconfig>=2.14.2
+    @XorgBase-Main:LibXrender>=0.9.11
+    @XorgBase-Main:LibX11>=1.8.6
+    @GraphicsLibraries-Main:FreeType>=2.13.1
+    @Shells-Main:Bash
+    @ProgrammingTools-Main:Binutils
+    @Utilities-Main:Coreutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make
 ALLOWEDLOCALTOOLS
     name: Configure
     type: Script

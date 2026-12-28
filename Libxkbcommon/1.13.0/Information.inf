@@ -9,16 +9,26 @@ DESCRIPTION
 WEBSITE
     https://github.com/xkbcommon/libxkbcommon
 DEPENDENCIES
+    @XorgBase-Main:Xkeyboard-Config>=2.39
+BUILDDEPENDENCIES
     @ProgrammingTools-Main:Meson>=1.6.0
     @XorgBase-Main:Xkeyboard-Config>=2.39
+    @ProgrammingTools-Main:Binutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Ninja
 OPTIONS
     name: Libxcb
     description: Enable libxcb support
     dependencies:
         @XorgBase-Main:Libxcb>=1.16
+    buildDependencies:
+        @XorgBase-Main:Libxcb>=1.16
 
     name: Wayland
     description: Enable wayland support
     dependencies:
+        @GraphicsLibraries-Main:Wayland>=1.22.0
+        @GraphicsLibraries-Main:Wayland-Protocols>=1.32
+    buildDependencies:
         @GraphicsLibraries-Main:Wayland>=1.22.0
         @GraphicsLibraries-Main:Wayland-Protocols>=1.32

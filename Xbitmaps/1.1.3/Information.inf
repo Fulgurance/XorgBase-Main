@@ -10,6 +10,13 @@ WEBSITE
     https://www.x.org/pub/individual/data
 DEPENDENCIES
     @XorgBase-Main:Util-Macros>=1.20.0
+BUILDDEPENDENCIES
+    @XorgBase-Main:Util-Macros>=1.20.0
+    @Shells-Main:Bash
+    @ProgrammingTools-Main:Binutils
+    @Utilities-Main:Coreutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make
 ALLOWEDLOCALTOOLS
     name: Configure
     type: Script

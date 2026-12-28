@@ -11,10 +11,20 @@ WEBSITE
 DEPENDENCIES
     @XorgBase-Main:LibXau>=1.0.11
     @XorgBase-Main:Xcb-Proto>=1.16.0
+BUILDDEPENDENCIES
+    @XorgBase-Main:LibXau>=1.0.11
+    @XorgBase-Main:Xcb-Proto>=1.16.0
+    @Shells-Main:Bash
+    @ProgrammingTools-Main:Binutils
+    @Utilities-Main:Coreutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make
 OPTIONS
     name: LibXdmcp
     description: Enable libXdmcp support
     dependencies:
+        @XorgBase-Main:LibXdmcp>=1.1.4
+    buildDependencies:
         @XorgBase-Main:LibXdmcp>=1.1.4
 ALLOWEDLOCALTOOLS
     name: Configure

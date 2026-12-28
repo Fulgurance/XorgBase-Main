@@ -10,4 +10,9 @@ WEBSITE
     https://gitlab.freedesktop.org/xorg/proto/xorgproto
 DEPENDENCIES
     @XorgBase-Main:Util-Macros>=1.20.0
+BUILDDEPENDENCIES
+    @XorgBase-Main:Util-Macros>=1.20.0
     @ProgrammingTools-Main:Meson>=1.6.0
+    @ProgrammingTools-Main:Binutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Ninja

@@ -9,6 +9,17 @@ DESCRIPTION
 WEBSITE
     https://gitlab.freedesktop.org/xorg/xserver
 DEPENDENCIES
+    @GraphicsLibraries-Main:Pixman>=0.42.2
+    @Fonts-Main:Font-Util>=1.4.0
+    @XorgBase-Main:Xorgproto>=2023.2
+    @XorgBase-Main:Xtrans>=1.5.0
+    @XorgBase-Main:Libxkbfile>=1.1.2
+    @XorgBase-Main:LibXfont>=2.0.6
+    @XorgBase-Main:LibXau>=1.0.11
+    @XorgBase-Main:Libpciaccess>=0.17
+    @XorgBase-Main:Xkeyboard-Config>=2.39
+    @XorgBase-Main:Libxcvt>=0.1.2
+BUILDDEPENDENCIES
     @ProgrammingTools-Main:Meson>=1.6.0
     @GraphicsLibraries-Main:Pixman>=0.42.2
     @Fonts-Main:Font-Util>=1.4.0
@@ -20,10 +31,15 @@ DEPENDENCIES
     @XorgBase-Main:Libpciaccess>=0.17
     @XorgBase-Main:Xkeyboard-Config>=2.39
     @XorgBase-Main:Libxcvt>=0.1.2
+    @ProgrammingTools-Main:Binutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Ninja
 OPTIONS
     name: Mesa
     description: Build GLX support using Mesa OpenGL
     dependencies:
+        @GraphicsLibraries-Main:Mesa>=23.1.6
+    buildDependencies:
         @GraphicsLibraries-Main:Mesa>=23.1.6
 
     name: Elogind
@@ -31,30 +47,42 @@ OPTIONS
     active: true
     dependencies:
         @Utilities-Main:Elogind>=252.9.0(Linux-Pam,Polkit)
+    buildDependencies:
+        @Utilities-Main:Elogind>=252.9.0(Linux-Pam,Polkit)
 
     name: Libepoxy
     description: Enable libepoxy support needed for glamor
     dependencies:
+        @GraphicsLibraries-Main:Libepoxy>=1.5.10
+    buildDependencies:
         @GraphicsLibraries-Main:Libepoxy>=1.5.10
 
     name: Libtirpc
     description: Enable libtirpc support
     dependencies:
         @NetworkingLibraries-Main:Libtirpc>=1.3.3
+    buildDependencies:
+        @NetworkingLibraries-Main:Libtirpc>=1.3.3
 
     name: LibXdmcp
     description: Enable libXdmcp support
     dependencies:
+        @XorgBase-Main:LibXdmcp>=1.1.4
+    buildDependencies:
         @XorgBase-Main:LibXdmcp>=1.1.4
 
     name: Xwayland
     description: Enable xwayland support
     dependencies:
         @XorgBase-Main:Xwayland>=23.2.0
+    buildDependencies:
+        @XorgBase-Main:Xwayland>=23.2.0
 
     name: Xf86-Input-Libinput
     description: Enable xf86-input-libinput support
     dependencies:
+        @InputDrivers-Main:Xf86-Input-Libinput>=1.3.0
+    buildDependencies:
         @InputDrivers-Main:Xf86-Input-Libinput>=1.3.0
 
     name: Acpid
@@ -62,40 +90,56 @@ OPTIONS
     active: true
     dependencies:
         @Utilities-Main:Acpid>=2.0.34
+    buildDependencies:
+        @Utilities-Main:Acpid>=2.0.34
 
     name: Libunwind
     description: Enable libunwind support
     dependencies:
+        @GraphicsLibraries-Main:Libunwind>=1.6.2
+    buildDependencies:
         @GraphicsLibraries-Main:Libunwind>=1.6.2
 
     name: Nettle
     description: Enable nettle support
     dependencies:
         @SecurityLibraries-Main:Nettle>=3.9.1
+    buildDependencies:
+        @SecurityLibraries-Main:Nettle>=3.9.1
 
     name: Libgcrypt
     description: Enable libgcrypt support
     dependencies:
+        @SecurityLibraries-Main:Libgcrypt>=1.10.2
+    buildDependencies:
         @SecurityLibraries-Main:Libgcrypt>=1.10.2
 
     name: Xcb-Util-Keysyms
     description: Enable xcb-util-keysyms support
     dependencies:
         @XorgBase-Main:Xcb-Util-Keysyms>=0.4.1
+    buildDependencies:
+        @XorgBase-Main:Xcb-Util-Keysyms>=0.4.1
 
     name: Xcb-Util-Image
     description: Enable xcb-util-image support
     dependencies:
+        @XorgBase-Main:Xcb-Util-Image>=0.4.1
+    buildDependencies:
         @XorgBase-Main:Xcb-Util-Image>=0.4.1
 
     name: Xcb-Util-Renderutil
     description: Enable xcb-util-renderutil support
     dependencies:
         @XorgBase-Main:Xcb-Util-Renderutil>=0.3.10
+    buildDependencies:
+        @XorgBase-Main:Xcb-Util-Renderutil>=0.3.10
 
     name: Xcb-Util-Wm
     description: Enable xcb-util-Wm support
     dependencies:
+        @XorgBase-Main:Xcb-Util-Wm>=0.4.2
+    buildDependencies:
         @XorgBase-Main:Xcb-Util-Wm>=0.4.2
 ALLOWCODEPENDENCIES
     @InputDrivers-Main:Xf86-Input-Libinput

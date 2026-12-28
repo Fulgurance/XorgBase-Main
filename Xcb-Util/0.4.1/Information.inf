@@ -10,6 +10,13 @@ WEBSITE
     https://gitlab.freedesktop.org/xorg/lib/libxcb-util
 DEPENDENCIES
     @XorgBase-Main:Libxcb>=1.16
+BUILDDEPENDENCIES
+    @XorgBase-Main:Libxcb>=1.16
+    @Shells-Main:Bash
+    @ProgrammingTools-Main:Binutils
+    @Utilities-Main:Coreutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make
 ALLOWEDLOCALTOOLS
     name: Configure
     type: Script

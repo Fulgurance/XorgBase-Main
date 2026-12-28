@@ -13,6 +13,16 @@ DEPENDENCIES
     @XorgBase-Main:LibX11>=1.8.6
     @XorgBase-Main:LibXxf86vm>=1.1.5
     @XorgBase-Main:Xorgproto>=2023.2
+BUILDDEPENDENCIES
+    @SystemBase-Main:SystemBase>=0.2.0
+    @XorgBase-Main:LibX11>=1.8.6
+    @XorgBase-Main:LibXxf86vm>=1.1.5
+    @XorgBase-Main:Xorgproto>=2023.2
+    @Shells-Main:Bash
+    @ProgrammingTools-Main:Binutils
+    @Utilities-Main:Coreutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make
 ALLOWEDLOCALTOOLS
     name: Configure
     type: Script
