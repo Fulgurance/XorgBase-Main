@@ -10,21 +10,14 @@ WEBSITE
     https://gitlab.freedesktop.org/alanc/cursors
 DEPENDENCIES
     @XorgBase-Main:Xcursorgen>=1.0.8
-
     @XorgBase-Main:LibXcursor>=1.2.1
 BUILDDEPENDENCIES
     @XorgBase-Main:Xcursorgen>=1.0.8
-
     @XorgBase-Main:LibXcursor>=1.2.1
-
     @Shells-Main:Bash
-
     @ProgrammingTools-Main:Binutils
-
     @Utilities-Main:Coreutils
-
     @ProgrammingTools-Main:Gcc
-
     @ProgrammingTools-Main:Make
 ALLOWEDLOCALTOOLS
     name: Configure

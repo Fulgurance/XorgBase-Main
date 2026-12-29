@@ -8,14 +8,14 @@ class Target < ISM::Software
                                  --sysconfdir=/etc       \
                                  --localstatedir=/var    \
                                  --disable-static",
-                     path: buildPath)
+                     path: inSourceBuildPath)
     end
 
     def prepareInstallation
         super
 
         runMakeCommand( arguments:  "DESTDIR=#{stagedPath} install",
-                    path:       buildPath)
+                    path:       inSourceBuildPath)
     end
 
 end

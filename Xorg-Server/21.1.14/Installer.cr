@@ -15,11 +15,6 @@ class Target < ISM::Software
         GlxDisabled = "-Dglx=false"
     end
 
-    def prepare
-        @buildDirectory = true
-        super
-    end
-
     def configure
         super
 
@@ -49,7 +44,7 @@ class Target < ISM::Software
 
         runMesonCommand(arguments:  "setup --wrap-mode=nofallback                                                  \
                                     --reconfigure                                           \
-                                    #{@buildDirectoryNames["MainBuild"]}                    \
+                                    #{buildPath}                    \
                                     --prefix=/usr                                           \
                                     --localstatedir=/var                                    \
                                     -Dsuid_wrapper=true                                     \

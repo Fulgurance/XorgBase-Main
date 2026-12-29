@@ -10,25 +10,16 @@ WEBSITE
     https://gitlab.freedesktop.org/xorg/app/xset
 DEPENDENCIES
     @SystemBase-Main:SystemBase>=0.2.0
-
     @XorgBase-Main:Xorgproto>=2023.2
-
     @XorgBase-Main:LibXmu>=1.1.4
 BUILDDEPENDENCIES
     @SystemBase-Main:SystemBase>=0.2.0
-
     @XorgBase-Main:Xorgproto>=2023.2
-
     @XorgBase-Main:LibXmu>=1.1.4
-
     @Shells-Main:Bash
-
     @ProgrammingTools-Main:Binutils
-
     @Utilities-Main:Coreutils
-
     @ProgrammingTools-Main:Gcc
-
     @ProgrammingTools-Main:Make
 ALLOWEDLOCALTOOLS
     name: Configure

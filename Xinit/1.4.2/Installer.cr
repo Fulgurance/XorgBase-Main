@@ -9,20 +9,20 @@ class Target < ISM::Software
                                  --localstatedir=/var    \
                                  --disable-static        \
                                  --with-xinitdir=/etc/X11/app-defaults",
-                     path: buildPath)
+                     path: inSourceBuildPath)
     end
     
     def build
         super
 
-        runMakeCommand(path: buildPath)
+        runMakeCommand(path: inSourceBuildPath)
     end
     
     def prepareInstallation
         super
 
         runMakeCommand( arguments:  "DESTDIR=#{stagedPath} install",
-                    path:       buildPath)
+                    path:       inSourceBuildPath)
     end
 
 end

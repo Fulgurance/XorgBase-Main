@@ -10,9 +10,6 @@ WEBSITE
     https://gitlab.freedesktop.org/xkeyboard-config/xkeyboard-config
 BUILDDEPENDENCIES
     @ProgrammingTools-Main:Meson>=1.6.0
-
     @ProgrammingTools-Main:Binutils
-
     @ProgrammingTools-Main:Gcc
-
     @ProgrammingTools-Main:Ninja
