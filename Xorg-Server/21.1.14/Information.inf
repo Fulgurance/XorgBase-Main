@@ -145,3 +145,5 @@ ALLOWCODEPENDENCIES
     @InputDrivers-Main:Xf86-Input-Libinput
 COMPONENTS
     name: GraphicalServer
+BUILDREQUIREMENTS
+    allowedLinkers: Bfd, Lld, Mold, Wild

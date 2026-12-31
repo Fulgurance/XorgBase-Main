@@ -35,3 +35,5 @@ ALLOWEDARGUMENTS
     tool: Configure
     sequence: --prefix=/usr --without-xft --without-xkb --sysconfdir=/etc --localstatedir=/var --disable-static
     phases: Configure
+BUILDREQUIREMENTS
+    allowedLinkers: Bfd, Lld, Mold, Wild

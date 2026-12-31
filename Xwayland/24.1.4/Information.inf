@@ -82,3 +82,5 @@ OPTIONS
         @Xml-Main:Xmlto>=0.0.28
 COMPONENTS
     name: GraphicalServer
+BUILDREQUIREMENTS
+    allowedLinkers: Bfd, Lld, Mold, Wild
